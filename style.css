@@ -281,7 +281,7 @@ footer nav ol li a {
   }
 }
 
-@media (max-width: 375px) {
+@media (max-width: 475px) {
   .conteiner {
     max-width: 327px;
   }
